@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![Scripts: 26](https://img.shields.io/badge/Auditors-26%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3156--26--26---self-test-pass)
-[![Self-Test: 26/26 PASS](https://img.shields.io/badge/Self--Test-26%2F26%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
+[![Scripts: 27](https://img.shields.io/badge/Auditors-27%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3157--27--27---self-test-pass)
+[![Self-Test: 27/27 PASS](https://img.shields.io/badge/Self--Test-27%2F27%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
 [![SARIF 2.1.0](https://img.shields.io/badge/Output-OASIS%20SARIF%202.1.0-orange.svg)](#usage-in-cicd-github-code-scanning--sarif-210)
 
-Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security audit CLI vault** featuring **26 standalone SARIF 2.1.0 security auditors** extracted from **Seasons 31–56** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
+Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security audit CLI vault** featuring **27 standalone SARIF 2.1.0 security auditors** extracted from **Seasons 31–57** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
 
-Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 + JSON output**, and built-in deterministic **`--self-test`** verification — **26 / 26 PASS** covering **160 core security & compliance rules**).
+Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 + JSON output**, and built-in deterministic **`--self-test`** verification — **27 / 27 PASS** covering **166 core security & compliance rules**).
 
 > **Note on Scope:** This public repository publishes **only the standalone open-source Python CLI tool scripts** for rapid evaluation and CI/CD integration. Full engineering deep-dives, real-world forensics walkthroughs, threat models, attack/defense case studies, and architecture essays remain exclusively in the **Laabe Studio Substack Newsletter** (**https://laabestudio.substack.com/**).
 
@@ -16,19 +16,20 @@ Every script in `scripts/` is a self-contained single Python file (**0 third-par
 
 ## Subscribe & Explore the Full Laabe Studio Ecosystem
 
-- **Read the Deep-Dive Engineering Columns (Seasons 31–56 & Beyond)**: https://laabestudio.substack.com/
+- **Read the Deep-Dive Engineering Columns (Seasons 31–57 & Beyond)**: https://laabestudio.substack.com/
 - **300 Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/
 - **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 135 Pro CLI Toolkits)**: https://laabe-studio.pages.dev/
 - **Whop Flagship Store**: https://whop.com/laabe-studio/
 - **67 Amazon KDP Technical Book Code Labs (8,207 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
-- **53 Free MIT DevSecOps Mini CLI Scanners (1,833 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
+- **54 Free MIT DevSecOps Mini CLI Scanners (1,899 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
 
 ---
 
-## Single-File Security Auditors Index (Seasons 31–56 · 26 / 26 `--self-test` PASS)
+## Single-File Security Auditors Index (Seasons 31–57 · 27 / 27 `--self-test` PASS)
 
 | Season | Script | Auditor & Version | Core Security & Compliance Scope (SARIF 2.1.0) | Self-Test Verification | Deep-Dive Column |
 |---|---|---|---|---|---|
+| **Season 57** | [`scripts/s57_laabe_identity_guard57.py`](./scripts/s57_laabe_identity_guard57.py) | `LaabeIdentityGuard57 v6.4.0` | SPIFFE/SPIRE Wildcard Trust Domains, X.509-SVID TTL (`<=1h`) & Node Selectors, Apollo GraphQL Federation Depth/Introspection & FluxCD Cosign OCI/Kustomize Drift | **PASS** (10 findings · 6/6 rules · 0 FP) | [Substack Issue #209](https://laabestudio.substack.com/) |
 | **Season 56** | [`scripts/s56_laabe_agent_shield56.py`](./scripts/s56_laabe_agent_shield56.py) | `LaabeAgentShield56 v6.3.0` | MCP Tool Poisoning & Digest Pinning, Stripe Webhook HMAC/Replay/PCI-DSS 4.0 & Supabase `FORCE ROW LEVEL SECURITY` Isolation | **PASS** (9 findings · 6/6 rules · 0 FP) | [Substack Issue #205](https://laabestudio.substack.com/) |
 | **Season 55** | [`scripts/s55_laabe_sovereign_1000_guard.py`](./scripts/s55_laabe_sovereign_1000_guard.py) | `LaabeSovereign1000Guard v6.2.0` | GitHub Actions OIDC, SLSA Level 3 Provenance, Cloudflare Workers D1/R2 & EU DORA Resilience | **PASS** (10 findings · 6/6 rules · 0 FP) | [Substack Issue #201](https://laabestudio.substack.com/) |
 | **Season 54** | [`scripts/s54_laabe_quantum_seal54.py`](./scripts/s54_laabe_quantum_seal54.py) | `LaabeQuantumSeal54 v5.4.0` | Post-Quantum CBOM / Hybrid ML-KEM-768 TLS, Airflow DAG Serialization, Temporal Codecs & Apache Iceberg ACLs | **PASS** (9 findings · 6/6 rules · 0 FP) | [Substack Season 54](https://laabestudio.substack.com/) |
@@ -60,16 +61,16 @@ Every script in `scripts/` is a self-contained single Python file (**0 third-par
 
 ## Quick Start (Zero Dependencies · Zero Bytecode)
 
-Clone and verify all **26** single-file security auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
+Clone and verify all **27** single-file security auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
 
 ```bash
 git clone https://github.com/himanny607-boop/laabe-studio-substack-cli-vault.git
 cd laabe-studio-substack-cli-vault
 
-# Verify a single auditor (e.g. Season 56 AgentShield56):
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s56_laabe_agent_shield56.py --self-test
+# Verify a single auditor (e.g. Season 57 IdentityGuard57):
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s57_laabe_identity_guard57.py --self-test
 
-# Verify all 26 Substack CLI Vault scripts in one command:
+# Verify all 27 Substack CLI Vault scripts in one command:
 for f in scripts/*.py; do
   echo "=== $f ==="
   PYTHONDONTWRITEBYTECODE=1 python3 -B "$f" --self-test
@@ -81,7 +82,7 @@ done
 Every script emits native **OASIS SARIF 2.1.0** for direct upload to GitHub Security Code Scanning. Inspect CLI flags for any `argparse`-enabled auditor via `--help`:
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s56_laabe_agent_shield56.py --help
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s57_laabe_identity_guard57.py --help
 ```
 
 ---
