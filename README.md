@@ -1,8 +1,14 @@
 # Laabe Studio — Substack CLI Vault (Open-Source Single-File Security Auditors)
 
-Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security audit CLI vault** featuring **10 standalone SARIF 2.1.0 security auditors** extracted from **Seasons 46–55** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
+[![Scripts: 25](https://img.shields.io/badge/Auditors-25%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3155--25--25---self-test-pass)
+[![Self-Test: 25/25 PASS](https://img.shields.io/badge/Self--Test-25%2F25%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
+[![SARIF 2.1.0](https://img.shields.io/badge/Output-OASIS%20SARIF%202.1.0-orange.svg)](#usage-in-cicd-github-code-scanning--sarif-210)
 
-Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 + JSON output**, and built-in deterministic **`--self-test`** verification — **10 / 10 PASS** covering **60 core rules** with **0 false positives** on hardened baselines).
+Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security audit CLI vault** featuring **25 standalone SARIF 2.1.0 security auditors** extracted from **Seasons 31–55** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
+
+Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 + JSON output**, and built-in deterministic **`--self-test`** verification — **25 / 25 PASS** covering **154 core security & compliance rules**).
 
 > **Note on Scope:** This public repository publishes **only the standalone open-source Python CLI tool scripts** for rapid evaluation and CI/CD integration. Full engineering deep-dives, real-world forensics walkthroughs, threat models, attack/defense case studies, and architecture essays remain exclusively in the **Laabe Studio Substack Newsletter** (**https://laabestudio.substack.com/**).
 
@@ -10,17 +16,18 @@ Every script in `scripts/` is a self-contained single Python file (**0 third-par
 
 ## Subscribe & Explore the Full Laabe Studio Ecosystem
 
-- **Read the Deep-Dive Engineering Columns (Seasons 46–55 & Beyond)**: https://laabestudio.substack.com/
-- **290+ Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/
-- **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 130+ Pro CLI Toolkits)**: https://laabe-studio.pages.dev/
+- **Read the Deep-Dive Engineering Columns (Seasons 31–55 & Beyond)**: https://laabestudio.substack.com/
+- **292 Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/
+- **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 132 Pro CLI Toolkits)**: https://laabe-studio.pages.dev/
+- **Whop Flagship Store**: https://whop.com/laabe-studio/
 - **13 Amazon KDP Technical Book Code Labs (2,946 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
-- **52 Free MIT DevSecOps Mini CLI Scanners**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
+- **52 Free MIT DevSecOps Mini CLI Scanners (1,769 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
 
 ---
 
-## Single-File Security Auditors Index (Seasons 46–55 · 10 / 10 `--self-test` PASS)
+## Single-File Security Auditors Index (Seasons 31–55 · 25 / 25 `--self-test` PASS)
 
-| Season | Script | Auditor & Version | Core Security & Compliance Scope (6 Rules Each · SARIF 2.1.0) | Self-Test Verification | Deep-Dive Column |
+| Season | Script | Auditor & Version | Core Security & Compliance Scope (SARIF 2.1.0) | Self-Test Verification | Deep-Dive Column |
 |---|---|---|---|---|---|
 | **Season 55** | [`scripts/s55_laabe_sovereign_1000_guard.py`](./scripts/s55_laabe_sovereign_1000_guard.py) | `LaabeSovereign1000Guard v6.2.0` | GitHub Actions OIDC, SLSA Level 3 Provenance, Cloudflare Workers D1/R2 & EU DORA Resilience | **PASS** (10 findings · 6/6 rules · 0 FP) | [Substack Issue #201](https://laabestudio.substack.com/) |
 | **Season 54** | [`scripts/s54_laabe_quantum_seal54.py`](./scripts/s54_laabe_quantum_seal54.py) | `LaabeQuantumSeal54 v5.4.0` | Post-Quantum CBOM / Hybrid ML-KEM-768 TLS, Airflow DAG Serialization, Temporal Codecs & Apache Iceberg ACLs | **PASS** (9 findings · 6/6 rules · 0 FP) | [Substack Season 54](https://laabestudio.substack.com/) |
@@ -32,12 +39,27 @@ Every script in `scripts/` is a self-contained single Python file (**0 third-par
 | **Season 48** | [`scripts/s48_laabe_tenant_guard.py`](./scripts/s48_laabe_tenant_guard.py) | `LaabeTenantGuard v4.8.0` | PostgreSQL Multi-Tenant RLS, AWS Organizations SCP / IAM Trust & OpenTelemetry PII Redaction | **PASS** (7 findings · 6/6 rules · 0 FP) | [Substack Season 48](https://laabestudio.substack.com/) |
 | **Season 47** | [`scripts/s47_laabe_stream_cache_guard.py`](./scripts/s47_laabe_stream_cache_guard.py) | `LaabeStreamCacheGuard v4.7.0` | Apache Kafka Broker ACLs, Redis/Valkey Lua RCE Hardening & ISO/IEC 27001:2022 Streaming Controls | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 47](https://laabestudio.substack.com/) |
 | **Season 46** | [`scripts/s46_laabe_quantum_policy_guard.py`](./scripts/s46_laabe_quantum_policy_guard.py) | `LaabeQuantumPolicyGuard v4.6.0` | Post-Quantum CBOM & TLS Cutover, GitHub Actions `pull_request_target` Poisoning & K8s NetworkPolicy | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 46](https://laabestudio.substack.com/) |
+| **Season 45** | [`scripts/s45_laabe_route_lock_guard.py`](./scripts/s45_laabe_route_lock_guard.py) | `LaabeRouteLockGuard v4.5.0` | BGP RPKI Route Origin Validation, DNSSEC Trust-Chain & Terraform Lockfile `h1:`/`zh:` Integrity | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 45](https://laabestudio.substack.com/) |
+| **Season 44** | [`scripts/s44_laabe_sovereign_soc2_guard.py`](./scripts/s44_laabe_sovereign_soc2_guard.py) | `LaabeSovereignSOC2Guard v4.4.0` | EU Sovereign Cloud FIPS 140-3 HSM, HIPAA Technical Safeguards & SOC 2 Type II Merkle Audit Chain | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 44](https://laabestudio.substack.com/) |
+| **Season 43** | [`scripts/s43_laabe_pci_sbom_finops_guard.py`](./scripts/s43_laabe_pci_sbom_finops_guard.py) | `LaabePCISBOMFinOpsGuard v4.3.0` | PCI-DSS 4.0, Container OCI Digest Pinning, Cosign Attestation, CycloneDX SBOM & K8s FinOps Guardrails | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 43](https://laabestudio.substack.com/) |
+| **Season 42** | [`scripts/s42_laabe_mcp_vault_mesh_guard.py`](./scripts/s42_laabe_mcp_vault_mesh_guard.py) | `LaabeMCPVaultMeshGuard v1.0.0` | MCP AI Agent Prompt Injection & Manifest Pinning, Service Mesh mTLS/SPIFFE & HashiCorp Vault Leases | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 42](https://laabestudio.substack.com/) |
+| **Season 41** | [`scripts/s41_laabe_kernel_graph_guard.py`](./scripts/s41_laabe_kernel_graph_guard.py) | `LaabeKernelGraphGuard v1.0.0` | eBPF Tetragon Kernel Runtime Policies, Kubernetes Runtime Security & GraphQL Zero-Trust Hardening | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 41](https://laabestudio.substack.com/) |
+| **Season 40** | [`scripts/s40_laabe_terraform_slsa_guard.py`](./scripts/s40_laabe_terraform_slsa_guard.py) | `LaabeTerraformSLSAGuard v4.0.0` | Terraform State Drift, Secret Leakage & SLSA Provenance Supply-Chain Verification | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 40](https://laabestudio.substack.com/) |
+| **Season 39** | [`scripts/s39_laabe_multiregion_dr_guard.py`](./scripts/s39_laabe_multiregion_dr_guard.py) | `LaabeMultiRegionDRGuard v1.0.0` | Multi-Region Disaster Recovery (RTO/RPO) & S3 Object Lock Immutable Backup Governance | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 39](https://laabestudio.substack.com/) |
+| **Season 38** | [`scripts/s38_laabe_cyclonedx_openvex_gate.py`](./scripts/s38_laabe_cyclonedx_openvex_gate.py) | `CycloneDX-OpenVEX-Gate-Engine v1.0.0` | CycloneDX 1.5 SBOM + OpenVEX Automated CVE Waiver & GPL Copyleft Contagion Gate | **PASS** (6 findings · 6/6 rules · 0 FP) | [Substack Season 38](https://laabestudio.substack.com/) |
+| **Season 37** | [`scripts/s37_laabe_spiffe_cilium_egress_auditor.py`](./scripts/s37_laabe_spiffe_cilium_egress_auditor.py) | `LaabeSpiffeCiliumEgressAuditor v1.0.0` | SPIFFE Workload Identity & Cilium Service Mesh Egress Zero-Trust Policy Auditing | **PASS** (9 findings · 6/6 rules · 0 FP) | [Substack Season 37](https://laabestudio.substack.com/) |
+| **Season 36** | [`scripts/s36_laabe_soc2_pbc_aggregator.py`](./scripts/s36_laabe_soc2_pbc_aggregator.py) | `LaabeSOC2PBCAggregator v1.0.0` | SOC 2 Type II PBC Evidence Verifier & Multi-Tool SARIF 2.1.0 Deduplicating Aggregator | **PASS** (5 PBC + 2 dedup · 5/5 core rules) | [Substack Season 36](https://laabestudio.substack.com/) |
+| **Season 35** | [`scripts/s35_laabe_cloud_iam_drift_scanner.py`](./scripts/s35_laabe_cloud_iam_drift_scanner.py) | `LaabeCloudIAMDriftScanner v1.0.0` | Multi-Cloud IAM Policy Differential Drift Scanner (GitOps Baseline vs Live Cloud Snapshots) | **PASS** (7 findings · 6/6 rules) | [Substack Season 35](https://laabestudio.substack.com/) |
+| **Season 34** | [`scripts/s34_laabe_lockfile_supply_chain_auditor.py`](./scripts/s34_laabe_lockfile_supply_chain_auditor.py) | `LaabeLockfileSupplyChainAuditor v1.0.0` | Multi-Ecosystem Lockfile Typosquatting & SHA Hash Integrity Verification (`npm`/`PyPI`/`Cargo`/`Go`) | **PASS** (12 findings · 6/6 rules) | [Substack Season 34](https://laabestudio.substack.com/) |
+| **Season 33** | [`scripts/s33_laabe_llm_dlp_guardrails.py`](./scripts/s33_laabe_llm_dlp_guardrails.py) | `Laabe-LLM-DLP-Guardrails v1.0.0` | LLM Prompt Injection, System-Prompt Exfiltration & Sensitive PII/Secret DLP Guardrails | **PASS** (9 findings · 6/6 rules) | [Substack Season 33](https://laabestudio.substack.com/) |
+| **Season 32** | [`scripts/s32_laabe_kube_rbac_guard.py`](./scripts/s32_laabe_kube_rbac_guard.py) | `LaabeKubeRBACGuard v1.0.0` | Kubernetes RBAC Privilege Escalation Chains, Cross-Namespace Secret Exfiltration & Impersonation | **PASS** (5 findings · 5/5 rules) | [Substack Season 32](https://laabestudio.substack.com/) |
+| **Season 31** | [`scripts/s31_laabe_mcpshield_edge_audit.py`](./scripts/s31_laabe_mcpshield_edge_audit.py) | `Laabe-MCPShield-Edge-Auditor v1.0.0` | MCP Tool JSON Schema Poisoning (Zero-Width/Bidi/Rug-Pull), CORS Edge Headers & OpenSSH Hardening | **PASS** (12 findings · 12/12 rules) | [Substack Season 31](https://laabestudio.substack.com/) |
 
 ---
 
 ## Quick Start (Zero Dependencies · Zero Bytecode)
 
-Clone and verify all 10 single-file security auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
+Clone and verify all **25** single-file security auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
 
 ```bash
 git clone https://github.com/himanny607-boop/laabe-studio-substack-cli-vault.git
@@ -46,7 +68,7 @@ cd laabe-studio-substack-cli-vault
 # Verify a single auditor (e.g. Season 55 Sovereign 1000 Guard):
 PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s55_laabe_sovereign_1000_guard.py --self-test
 
-# Verify all 10 Substack CLI Vault scripts in one command:
+# Verify all 25 Substack CLI Vault scripts in one command:
 for f in scripts/*.py; do
   echo "=== $f ==="
   PYTHONDONTWRITEBYTECODE=1 python3 -B "$f" --self-test
@@ -55,7 +77,7 @@ done
 
 ### Usage in CI/CD (GitHub Code Scanning / SARIF 2.1.0)
 
-Each script supports `--help` to inspect its target manifest path flags and `--sarif` / `--format sarif` export options for native upload into GitHub Security Code Scanning:
+Every script emits native **OASIS SARIF 2.1.0** for direct upload to GitHub Security Code Scanning. Inspect CLI flags for any `argparse`-enabled auditor via `--help`:
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s55_laabe_sovereign_1000_guard.py --help
@@ -66,8 +88,9 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s55_laabe_sovereign_1000_guard.py -
 ## Go Deeper
 
 - **Full Forensic Analyses, Attack Replays & Architecture Blueprints**: Subscribe to the **Laabe Studio Substack Newsletter** → **https://laabestudio.substack.com/**
-- **Interactive Browser Evaluators (290+ Free Offline Tools)**: **https://himanny607-boop.github.io/laabe-studio-site/**
+- **Interactive Browser Evaluators (292 Free Offline Tools)**: **https://himanny607-boop.github.io/laabe-studio-site/**
 - **Enterprise Production Rule Packs & `LS-130 ($999)` 500-Seat Sovereign Vault**: **https://laabe-studio.pages.dev/**
+- **Whop Flagship Store**: **https://whop.com/laabe-studio/**
 
 ## License
 
