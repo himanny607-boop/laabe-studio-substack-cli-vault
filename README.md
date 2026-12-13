@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![Scripts: 33](https://img.shields.io/badge/Auditors-33%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3163--33--33---self-test-pass)
-[![Self-Test: 33/33 PASS](https://img.shields.io/badge/Self--Test-33%2F33%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
+[![Scripts: 34](https://img.shields.io/badge/Auditors-34%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3164--34--34---self-test-pass)
+[![Self-Test: 34/34 PASS](https://img.shields.io/badge/Self--Test-34%2F34%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
 [![SARIF 2.1.0](https://img.shields.io/badge/Output-OASIS%20SARIF%202.1.0-orange.svg)](#usage-in-cicd-github-code-scanning--sarif-210)
 
-Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **33 standalone zero-dependency auditors** extracted from **Seasons 31–63** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
+Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **34 standalone zero-dependency auditors** extracted from **Seasons 31–64** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
 
-Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **33 / 33 PASS** covering **204 core security, FinOps & tax compliance rules**).
+Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **34 / 34 PASS** covering **220 core security, FinOps & tax compliance rules**).
 
 > **Note on Scope:** This public repository publishes **only the standalone open-source Python CLI tool scripts** for rapid evaluation and CI/CD integration. Full engineering deep-dives, real-world forensics walkthroughs, threat models, attack/defense case studies, and architecture essays remain exclusively in the **Laabe Studio Substack Newsletter** (**https://laabestudio.substack.com/**).
 
@@ -31,7 +31,7 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ## Subscribe & Explore the Full Laabe Studio Ecosystem
 
-- **Read the Deep-Dive Engineering Columns (Seasons 31–63 & Beyond)**: https://laabestudio.substack.com/
+- **Read the Deep-Dive Engineering Columns (Seasons 31–64 & Beyond)**: https://laabestudio.substack.com/
 - **316 Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/tools/
 - **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 141 Live Stripe Checkouts)**: https://laabe-studio.pages.dev/
 - **Whop Flagship Store (80+ Pro Editions)**: https://whop.com/laabe-studio/
@@ -40,10 +40,11 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Single-File Security Auditors Index (Seasons 31–63 · 33 / 33 `--self-test` PASS)
+## Single-File Security Auditors Index (Seasons 31–64 · 34 / 34 `--self-test` PASS)
 
 | Season | Script | Auditor & Version | Core Security & Compliance Scope (SARIF 2.1.0 / JSON) | Self-Test Verification | Deep-Dive Column |
 |---|---|---|---|---|---|
+| **Season 64** | [`scripts/s64_cicd_rls_audit64.py`](./scripts/s64_cicd_rls_audit64.py) | `CICDRLSAudit64 v7.4.0` | 2027 CI/CD Supply-Chain Zero-Leak Guardrails (GitHub Actions 40-char SHA Pinning, Scoped OIDC Federation, Secret-Exfil Hygiene, SLSA Provenance, Ephemeral Runners, `pull_request_target` Guard) & Supabase/PostgreSQL Multi-Tenant RLS Hardening (`FORCE ROW LEVEL SECURITY`, `auth.uid()`/`tenant_id` Isolation, No `USING(true)` Writes, Service-Role Leak Check & Predicate Index Coverage) | **PASS** (6/6 scenarios · CI/CD zero-leak 100/100 vs breach 8 findings · Supabase RLS hardened 100/100 vs leak 7 findings) | [Substack Issues #235–#238](https://laabestudio.substack.com/) |
 | **Season 63** | [`scripts/s63_edge_pgvector_audit63.py`](./scripts/s63_edge_pgvector_audit63.py) | `EdgePGVectorAudit63 v7.3.0` | 2027 Zero-Cost Cloudflare Edge SaaS Quota & Bill Auditor (Workers, D1, R2, KV, Tiered Cache) & PostgreSQL `pgvector` HNSW/halfvec RAM/P99 Latency, Multi-Tenant RLS Isolation & Connection Pooling Guard | **PASS** (6/6 scenarios · Edge `$0.0/mo` 100/100 vs over-quota 7 findings · pgvector 100/100 P99=27.12ms vs unsafe 4 findings) | [Substack Issues #231–#234](https://laabestudio.substack.com/) |
 | **Season 62** | [`scripts/s62_multi_psp_docker_audit62.py`](./scripts/s62_multi_psp_docker_audit62.py) | `MultiPSPDockerAudit62 v7.2.0` | 2027 Multi-PSP Webhook HMAC-SHA256 & Anti-Replay Guard (Stripe/LemonSqueezy/Paddle/PayPal), Idempotency Ledger & Zero-Trust Docker Hardening (`privileged`, non-root UID, `cap_drop ALL`, `read_only`, `no-new-privileges`, resource limits, plaintext secrets) | **PASS** (6/6 scenarios · Webhook idempotency/replay/sig OK · Docker hardened 100/100 vs unsafe 0/100 / 6 findings) | [Substack Issues #227–#230](https://laabestudio.substack.com/) |
 | **Season 61** | [`scripts/s61_solo_founder_tax_os_audit61.py`](./scripts/s61_solo_founder_tax_os_audit61.py) | `SoloFounderTaxOSAudit61 v7.1.0` | 2027 US Solo Founder Financial OS: Schedule C vs. S-Corp Form 2553 Breakeven, Reasonable Compensation Audit Triggers, Solo 401(k) Max-Out, Section 199A QBI & Form 1040-ES Safe Harbor | **PASS** (3/3 scenarios · `$6,228.80` S-Corp savings · Audit flags OK) | [Substack Issue #225](https://laabestudio.substack.com/) |
@@ -82,16 +83,16 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ## Quick Start (Zero Dependencies · Zero Bytecode)
 
-Clone and verify all **33** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
+Clone and verify all **34** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
 
 ```bash
 git clone https://github.com/himanny607-boop/laabe-studio-substack-cli-vault.git
 cd laabe-studio-substack-cli-vault
 
-# Verify a single auditor (e.g. Season 63 EdgePGVectorAudit63):
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s63_edge_pgvector_audit63.py --self-test
+# Verify a single auditor (e.g. Season 64 CICDRLSAudit64):
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s64_cicd_rls_audit64.py --self-test
 
-# Verify all 33 Substack CLI Vault scripts in one command:
+# Verify all 34 Substack CLI Vault scripts in one command:
 for f in scripts/*.py; do
   echo "=== $f ==="
   PYTHONDONTWRITEBYTECODE=1 python3 -B "$f" --self-test
@@ -103,7 +104,7 @@ done
 Every security auditor emits native **OASIS SARIF 2.1.0** (and FinOps/Tax OS auditors emit deterministic JSON) for CI/CD automation. Inspect CLI flags for any `argparse`-enabled auditor via `--help`:
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s63_edge_pgvector_audit63.py --help
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s64_cicd_rls_audit64.py --help
 ```
 
 ---
