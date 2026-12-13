@@ -14,13 +14,28 @@ Every script in `scripts/` is a self-contained single Python file (**0 third-par
 
 ---
 
+## Instant Pro Upgrade & Direct Checkout
+
+Need full production rulesets, automated remediation modules, executive compliance packs, or commercial multi-seat licensing? All **Pro Editions** are zero-dependency, offline-first, and available for instant download via **Stripe Direct Checkout** or **Whop**:
+
+| Edition | Scope & Commercial License | Direct Checkout |
+|---|---|---|
+| **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
+| **`LS-140` (`$129`)** | **AI Agent Sandbox & MCP Gateway Enterprise Guard Pro** — Schema pinning, sandbox isolation & SARIF 2.1.0 | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/3cIfZjfHp2BR2On6LBfQI2f) |
+| **`LS-137` (`$129`)** | **Zero-Trust SPIFFE/SPIRE & Workload Identity Guard Pro** — X.509/JWT-SVID & trust-domain enforcement | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/8x28wR2UD4JZ60zfi7fQI2c) |
+| **`LS-139` (`$99`)** | **OpenTelemetry & Observability PII Vault Guard Pro** — Span/log PII redaction & OTLP collector hardening | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
+| **`LS-130` (`$999`)** | **500-Seat Global Enterprise Security Suite** — Sovereign Master Vault, multi-org policies & 500-seat license | [**Enterprise Checkout (`$999`) →**](https://buy.stripe.com/4gM00l9j1gsH74D7PFfQI25) |
+| **Free Tools Hub** | **316 Zero-Backend Offline Browser Tools** — DevSecOps, FinOps, SBOM, MCP, OTel & SaaS calculators | [**Open 316 Free Tools →**](https://himanny607-boop.github.io/laabe-studio-site/tools/) |
+
+---
+
 ## Subscribe & Explore the Full Laabe Studio Ecosystem
 
 - **Read the Deep-Dive Engineering Columns (Seasons 31–58 & Beyond)**: https://laabestudio.substack.com/
-- **300 Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/
-- **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 135 Pro CLI Toolkits)**: https://laabe-studio.pages.dev/
-- **Whop Flagship Store**: https://whop.com/laabe-studio/
-- **67 Amazon KDP Technical Book Code Labs (8,207 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
+- **316 Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/tools/
+- **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 141 Live Stripe Checkouts)**: https://laabe-studio.pages.dev/
+- **Whop Flagship Store (80+ Pro Editions)**: https://whop.com/laabe-studio/
+- **70 Amazon KDP Technical Book Code Labs (9,078 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **55 Free MIT DevSecOps Mini CLI Scanners (1,965 Verified Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-mini
 
 ---
