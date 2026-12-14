@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![Scripts: 45](https://img.shields.io/badge/Auditors-45%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3175--45--45---self-test-pass)
-[![Self-Test: 45/45 PASS](https://img.shields.io/badge/Self--Test-45%2F45%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
+[![Scripts: 46](https://img.shields.io/badge/Auditors-46%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3176--46--46---self-test-pass)
+[![Self-Test: 46/46 PASS](https://img.shields.io/badge/Self--Test-46%2F46%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
 [![SARIF 2.1.0](https://img.shields.io/badge/Output-OASIS%20SARIF%202.1.0-orange.svg)](#usage-in-cicd-github-code-scanning--sarif-210)
 
-Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **45 standalone zero-dependency auditors** extracted from **Seasons 31–75** (celebrating the **75th Diamond Season Milestone**) of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
+Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **46 standalone zero-dependency auditors** extracted from **Seasons 31–76** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
 
-Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **45 / 45 PASS** covering **386 core security, FinOps & tax compliance rules**).
+Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **46 / 46 PASS** covering **400 core security, FinOps & tax compliance rules**).
 
 > **Note on Scope:** This public repository publishes **only the standalone open-source Python CLI tool scripts** for rapid evaluation and CI/CD integration. Full engineering deep-dives, real-world forensics walkthroughs, threat models, attack/defense case studies, and architecture essays remain exclusively in the **Laabe Studio Substack Newsletter** (**https://laabestudio.substack.com/**).
 
@@ -31,7 +31,7 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ## Subscribe & Explore the Full Laabe Studio Ecosystem
 
-- **Read the Deep-Dive Engineering Columns (Seasons 31–75 & Beyond)**: https://laabestudio.substack.com/
+- **Read the Deep-Dive Engineering Columns (Seasons 31–76 & Beyond)**: https://laabestudio.substack.com/
 - **316 Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/tools/
 - **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 141 Live Stripe Checkouts)**: https://laabe-studio.pages.dev/
 - **Whop Flagship Store (80+ Pro Editions)**: https://whop.com/laabe-studio/
@@ -40,10 +40,11 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Single-File Security Auditors Index (Seasons 31–75 · 45 / 45 `--self-test` PASS)
+## Single-File Security Auditors Index (Seasons 31–76 · 46 / 46 `--self-test` PASS)
 
 | Season | Script | Auditor & Version | Core Security & Compliance Scope (SARIF 2.1.0 / JSON) | Self-Test Verification | Deep-Dive Column |
 |---|---|---|---|---|---|
+| **Season 76** | [`scripts/s76_llm_container_audit76.py`](./scripts/s76_llm_container_audit76.py) | `LlmContainerAudit76 v8.6.0` | 2027 LLM PII Guardrails, Canary Vault & Indirect Prompt-Injection Firewall Audit (Streaming PII Redaction Gateway, Strict Mask / Format-Preserving Vault Tokenization, Unicode Homoglyph & Zero-Width Smuggling Normalizer, Indirect RAG Chunk Isolation Guard, System-Prompt Canary Exfiltration Trap, Guardrail p95 Latency <= 120ms SLA & Destructive MCP Tool Least-Privilege Sandbox + HITL — 7 core rules) & Rootless & Distroless Container Runtime Hardening Posture Audit (Rootless User Namespace Remapping UID != 0, Distroless Zero-Shell Base Image, `readOnlyRootFilesystem`, `drop: [ALL]` Linux Capabilities + `allowPrivilegeEscalation=false`, Seccomp `RuntimeDefault`/`LocalhostCustom`, Signed SBOM/CVE Attestation Freshness <= 24h & Immutable SHA-256 Digest + Cosign Verification — 7 core rules) | **PASS** (6/6 scenarios · LLM hardened 100/100 vs risk 7 findings / warn 90/100 · CTR hardened 100/100 vs risk 7 findings / warn 90/100) | [Substack Issues #283–#286](https://laabestudio.substack.com/) |
 | **Season 75** | [`scripts/s75_iac_k8s_audit75.py`](./scripts/s75_iac_k8s_audit75.py) | `IacK8sAudit75 v8.5.0` | **75th Diamond Season Milestone** — 2027 OpenTofu State Encryption & Fail-Closed Drift Gates (Native State & Plan Encryption, Managed KMS/Transit Key Provider `aws_kms`/`gcp_kms`/`openbao_transit`, Remote State Locking, CI Saved Plan Signature Verification, Fail-Closed Drift Gate, Drift Scan SLA <= 60m & `.terraform.lock.hcl` Strict Provider Hash Enforcement — 7 core rules) & Kubernetes Zero-Trust mTLS / SPIFFE / Cilium L7 Posture (Istio `STRICT` PeerAuthentication, Namespace Default-Deny Cilium/K8s NetworkPolicy, SPIFFE SVID TTL <= 60m, Pod Security Admission `restricted` Profile, Disable Default `automountServiceAccountToken`, etcd KMSv2 Envelope Encryption & CoreDNS / Cilium L7 FQDN Egress Allowlist — 7 core rules) | **PASS** (6/6 scenarios · TOFU hardened 100/100 vs risk 7 findings / warn 90/100 · K8S hardened 100/100 vs risk 7 findings / warn 90/100) | [Substack Issues #279–#282](https://laabestudio.substack.com/) |
 | **Season 74** | [`scripts/s74_otel_slsa_audit74.py`](./scripts/s74_otel_slsa_audit74.py) | `OtelSlsaAudit74 v8.4.0` | 2027 OpenTelemetry Tail-Sampling FinOps & Cardinality Governance (Tail Sampling + `decision_wait_sec <= 30s`, 100% Error-First Retention, Healthy Baseline Sample <= 10%/25%, `memory_limiter` Processor, High-Cardinality Label Scrubber, Daily Ingest GB Budget Cap & Trace-ID Load-Balancing Exporter — 7 core rules + 2 warnings) & SLSA Level 3 Artifact Signing Gates (Ephemeral Isolated Builder, in-toto v1 SLSA Level 3 Provenance, Keyless OIDC Fulcio Certs, Rekor Fail-Closed Verification, Immutable `@sha256` Digest Pinning, Signed CycloneDX/SPDX SBOM Attestation & Protected Ref Policy / Cert TTL <= 15m — 7 core rules + 1 warning) | **PASS** (6/6 scenarios · OTEL hardened 100/100 vs risk 7 findings / warn 85/100 · SLSA hardened 100/100 vs risk 7 findings / warn 85/100) | [Substack Issues #275–#278](https://laabestudio.substack.com/) |
 | **Season 73** | [`scripts/s73_agent_migration_audit73.py`](./scripts/s73_agent_migration_audit73.py) | `AgentMigrationAudit73 v8.3.0` | 2027 Multi-Agent Loop Breaker Policy Guardrails (`max_recursion_depth <= 12`, Hard Token Budget <= $250/run, Tool-Call Idempotency Required, Semantic Loop Hash Window >= 3, Circuit Breaker Cooldown >= 30s, Egress Allowlist Enforced & Max Child Agent Fanout <= 6 — 7 core rules + Pager Escalation Webhook) & Zero-Downtime Expand-Contract Schema Migrations (`lock_timeout_ms` 1–2000ms, `statement_timeout_ms` 1–15000ms, Phased Expand-Contract DDL, `CREATE INDEX CONCURRENTLY`, Backfill Batch <= 5000 Rows, Block Same-Release `DROP COLUMN` & Shadow-Read Checksum Parity — 7 core rules + Backfill IOPS Throttle) | **PASS** (6/6 scenarios · AGENT hardened 100/100 vs risk 7 findings / warn 85/100 · MIGRATION hardened 100/100 vs risk 7 findings / warn 85/100) | [Substack Issues #271–#274](https://laabestudio.substack.com/) |
@@ -94,16 +95,16 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ## Quick Start (Zero Dependencies · Zero Bytecode)
 
-Clone and verify all **45** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
+Clone and verify all **46** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
 
 ```bash
 git clone https://github.com/himanny607-boop/laabe-studio-substack-cli-vault.git
 cd laabe-studio-substack-cli-vault
 
-# Verify a single auditor (e.g. Season 75 IacK8sAudit75):
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s75_iac_k8s_audit75.py --self-test
+# Verify a single auditor (e.g. Season 76 LlmContainerAudit76):
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s76_llm_container_audit76.py --self-test
 
-# Verify all 45 Substack CLI Vault scripts in one command:
+# Verify all 46 Substack CLI Vault scripts in one command:
 for f in scripts/*.py; do
   echo "=== $f ==="
   PYTHONDONTWRITEBYTECODE=1 python3 -B "$f" --self-test
@@ -115,7 +116,7 @@ done
 Every security auditor emits native **OASIS SARIF 2.1.0** (and FinOps/Tax OS auditors emit deterministic JSON) for CI/CD automation. Inspect CLI flags for any `argparse`-enabled auditor via `--help`:
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s75_iac_k8s_audit75.py --help
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s76_llm_container_audit76.py --help
 ```
 
 ---
