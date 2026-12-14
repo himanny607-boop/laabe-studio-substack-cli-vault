@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![Scripts: 49](https://img.shields.io/badge/Auditors-49%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3179--49--49---self-test-pass)
-[![Self-Test: 49/49 PASS](https://img.shields.io/badge/Self--Test-49%2F49%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
+[![Scripts: 50](https://img.shields.io/badge/Auditors-50%20Single--File%20CLIs%20(Milestone)-00C853.svg)](#single-file-security-auditors-index-seasons-3180--50--50---self-test-pass)
+[![Self-Test: 50/50 PASS](https://img.shields.io/badge/Self--Test-50%2F50%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
 [![SARIF 2.1.0](https://img.shields.io/badge/Output-OASIS%20SARIF%202.1.0-orange.svg)](#usage-in-cicd-github-code-scanning--sarif-210)
 
-Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **49 standalone zero-dependency auditors** extracted from **Seasons 31–79** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
+Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **50 standalone zero-dependency auditors** (🏆 **50th CLI Milestone**) extracted from **Seasons 31–80** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
 
-Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **49 / 49 PASS** covering **442 core security, FinOps & tax compliance rules**).
+Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **50 / 50 PASS** covering **456 core security, FinOps & tax compliance rules**).
 
 > **Note on Scope:** This public repository publishes **only the standalone open-source Python CLI tool scripts** for rapid evaluation and CI/CD integration. Full engineering deep-dives, real-world forensics walkthroughs, threat models, attack/defense case studies, and architecture essays remain exclusively in the **Laabe Studio Substack Newsletter** (**https://laabestudio.substack.com/**).
 
@@ -40,10 +40,11 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Single-File Security Auditors Index (Seasons 31–79 · 49 / 49 `--self-test` PASS)
+## Single-File Security Auditors Index (Seasons 31–80 · 50 / 50 `--self-test` PASS)
 
 | Season | Script | Auditor & Version | Core Security & Compliance Scope (SARIF 2.1.0 / JSON) | Self-Test Verification | Deep-Dive Column |
 |---|---|---|---|---|---|
+| **Season 80** | [`scripts/s80_iam_graphql_audit80.py`](./scripts/s80_iam_graphql_audit80.py) | `IamGraphqlAudit80 v9.0.0` (🏆 50th CLI Milestone) | 2027 AWS IAM Permission Boundaries, Org SCPs, OIDC & STS Confused-Deputy Audit (Mandatory `iam:PermissionsBoundary` on Role Creation, Org SCP Denies Boundary Detachment/Tampering, Explicit ARN `iam:PassRole` Restriction, EC2 IMDSv2 Required & Hop-Limit=1, Cross-Account `sts:ExternalId` & `aws:SourceAccount` Guardrails, Short-Lived STS Session Duration `<= 60m` & Continuous IAM Access Analyzer External/Unused Access Alerting — `IAMB-001`–`IAMB-007`, 7 core rules) & GraphQL Zero-Trust Persisted Queries, Field-Level ABAC & Complexity Caps Audit (SHA-256 Persisted Query Allowlist Enforcement, Field-Level ABAC / Tenant Ownership Resolver Checks, Production `__schema`/`__type` Introspection Disabled, Strict Query Depth `<= 6` & Alias Count `<= 15` Caps, Static Query Cost Analysis & HTTP Batch Limits, Resolver Error Masking & Stack-Trace Redaction & Federated Subgraph mTLS + JWT `aud`/`iss` Pinning — `GQLZ-001`–`GQLZ-007`, 7 core rules) | **PASS** (6/6 scenarios · IAMB fortress 100/100 vs escalation_exposed 0/100 / warn 85/100 · GQLZ hardened 100/100 vs bola_exposed 0/100 / warn 85/100) | [Substack Issues #299–#302 (Issue #300 Milestone)](https://laabestudio.substack.com/) |
 | **Season 79** | [`scripts/s79_pgdr_edgewaf_audit79.py`](./scripts/s79_pgdr_edgewaf_audit79.py) | `PgDrEdgeWafAudit79 v8.9.0` | 2027 Multi-Region PostgreSQL WAL Archiving, Sub-Minute PITR & Split-Brain Failover Quorum Audit (Continuous Cross-Region WAL Archiving via pgBackRest/WAL-G, Verified PITR Restore Drill `<= 30d`, Synchronous Standby Quorum & STONITH Split-Brain Fencing, WAL Archive Timeout / RPO `<= 60s`, WORM Backup Object Lock Immutability, Data Checksums + Automated `pg_verifybackup` & Cross-Region TLS Replication + KMS Archive Encryption — `PGDR-001`–`PGDR-007`, 7 core rules) & Global Anycast Edge WAF, JA4 TLS Fingerprinting & Token-Bucket Rate-Limiting Audit (Origin mTLS Pull Certs & IP Lockdown, L4 Anycast SYN/QUIC Flood & HTTP/2 Rapid Reset Scrubbing, JA4/TLS Bot Fingerprinting, Per-IP/Per-ASN Token-Bucket Rate Limiting, Cache-Buster Query-String Normalization, GraphQL Depth/Alias & Payload Body Caps & Structured SIEM/Prometheus WAF Telemetry Streaming — `EWAF-001`–`EWAF-007`, 7 core rules) | **PASS** (6/6 scenarios · PGDR dr_ready 100/100 vs data_loss_risk 0/100 / warn 85/100 · EWAF hardened 100/100 vs origin_exposed 0/100 / warn 85/100) | [Substack Issues #295–#298](https://laabestudio.substack.com/) |
 | **Season 78** | [`scripts/s78_agent_slsa_audit78.py`](./scripts/s78_agent_slsa_audit78.py) | `AgentSlsaAudit78 v8.8.0` | 2027 Autonomous AI Agent MicroVM Sandboxing & MCP Tool-Authorization Audit (Firecracker MicroVM / gVisor `runsc` / Kata VM Isolation, Default-Deny Egress Firewall & IMDS `169.254.169.254` Block, MCP Tool JSON Schema & Argument Allowlist, HITL Cryptographic Approval for Destructive Tools, Zero Host `/var/run/docker.sock` Mount, Immutable Read-Only Rootfs + Ephemeral `/tmp` & Ephemeral Credential TTL `<= 15m` — `AGSB-001`–`AGSB-007`, 7 core rules) & GitHub Actions Keyless OIDC Federation & SLSA Level 3 Supply-Chain Audit (Keyless OIDC Cloud Auth, Full 40-Char Commit SHA Pinning for Third-Party Actions, Least-Privilege `read-all` Default `GITHUB_TOKEN`, Isolated SLSA Level 3 Provenance, Sigstore/Cosign Rekor Keyless Transparency Log Verification, Repo + Protected Branch OIDC `sub` Claim Pinning & Ephemeral Single-Job Self-Hosted Runners — `SLSA-001`–`SLSA-007`, 7 core rules) | **PASS** (6/6 scenarios · AGSB hardened 100/100 vs breach risk 0/100 / warn 85/100 · SLSA_OIDC verified 100/100 vs exposed 0/100 / warn 85/100) | [Substack Issues #291–#294](https://laabestudio.substack.com/) |
 | **Season 77** | [`scripts/s77_k8s_ebpf_otel_audit77.py`](./scripts/s77_k8s_ebpf_otel_audit77.py) | `K8sEbpfOtelAudit77 v8.7.0` | 2027 Kubernetes eBPF Zero-Trust Micro-Segmentation & SPIFFE mTLS Posture Audit (Cilium eBPF kube-proxy Replacement, Default-Deny L3/L4 CiliumNetworkPolicy, Strict SPIFFE/SPIRE eBPF/WireGuard mTLS Mode, Kernel eBPF LSM / Tetragon Runtime Enforcement, XDP Native Ingress DDoS Early-Drop, SPIFFE SVID TTL <= 60m & Hubble Forensic Ring-Buffer Export — 7 core rules) & OpenTelemetry Cardinality Governance & Tail-Sampling FinOps Cost Audit (Two-Tier Collector Tail-Sampling Gateway, Healthy 2xx Trace Sample <= 5.0%, 100% Error & p99 Latency Spike Retention, Metric Label Cardinality <= 5,000 Series Guard, Strip High-Churn `pod_uid`/`request_id` Labels, OTLP gRPC zstd Batch Compression + `memory_limiter` & Observability Spend <= 8.0% of Cloud Compute Bill — 7 core rules) | **PASS** (6/6 scenarios · EBPF hardened 100/100 vs risk 7 findings / warn 90/100 · OTEL optimized 100/100 vs runaway 7 findings / warn 90/100) | [Substack Issues #287–#290](https://laabestudio.substack.com/) |
@@ -98,16 +99,16 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ## Quick Start (Zero Dependencies · Zero Bytecode)
 
-Clone and verify all **49** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
+Clone and verify all **50** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
 
 ```bash
 git clone https://github.com/himanny607-boop/laabe-studio-substack-cli-vault.git
 cd laabe-studio-substack-cli-vault
 
-# Verify a single auditor (e.g. Season 79 PgDrEdgeWafAudit79):
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s79_pgdr_edgewaf_audit79.py --self-test
+# Verify a single auditor (e.g. Season 80 IamGraphqlAudit80 — 50th CLI Milestone):
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s80_iam_graphql_audit80.py --self-test
 
-# Verify all 49 Substack CLI Vault scripts in one command:
+# Verify all 50 Substack CLI Vault scripts in one command:
 for f in scripts/*.py; do
   echo "=== $f ==="
   PYTHONDONTWRITEBYTECODE=1 python3 -B "$f" --self-test
@@ -119,7 +120,7 @@ done
 Every security auditor emits native **OASIS SARIF 2.1.0** (and FinOps/Tax OS auditors emit deterministic JSON) for CI/CD automation. Inspect CLI flags for any `argparse`-enabled auditor via `--help`:
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s79_pgdr_edgewaf_audit79.py --help
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s80_iam_graphql_audit80.py --help
 ```
 
 ---
