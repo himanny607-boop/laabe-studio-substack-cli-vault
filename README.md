@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![Scripts: 42](https://img.shields.io/badge/Auditors-42%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3172--42--42---self-test-pass)
-[![Self-Test: 42/42 PASS](https://img.shields.io/badge/Self--Test-42%2F42%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
+[![Scripts: 43](https://img.shields.io/badge/Auditors-43%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-3173--43--43---self-test-pass)
+[![Self-Test: 43/43 PASS](https://img.shields.io/badge/Self--Test-43%2F43%20PASS-brightgreen.svg)](#quick-start-zero-dependencies--zero-bytecode)
 [![SARIF 2.1.0](https://img.shields.io/badge/Output-OASIS%20SARIF%202.1.0-orange.svg)](#usage-in-cicd-github-code-scanning--sarif-210)
 
-Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **42 standalone zero-dependency auditors** extracted from **Seasons 31–72** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
+Curated **MIT-licensed single-file, zero-dependency Python 3.11+ security & FinOps audit CLI vault** featuring **43 standalone zero-dependency auditors** extracted from **Seasons 31–73** of the **Laabe Studio Engineering Dispatch** newsletter on Substack.
 
-Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **42 / 42 PASS** covering **344 core security, FinOps & tax compliance rules**).
+Every script in `scripts/` is a self-contained single Python file (**0 third-party dependencies**, **0 network calls**, **native OASIS SARIF 2.1.0 / deterministic JSON output**, and built-in **`--self-test`** verification — **43 / 43 PASS** covering **358 core security, FinOps & tax compliance rules**).
 
 > **Note on Scope:** This public repository publishes **only the standalone open-source Python CLI tool scripts** for rapid evaluation and CI/CD integration. Full engineering deep-dives, real-world forensics walkthroughs, threat models, attack/defense case studies, and architecture essays remain exclusively in the **Laabe Studio Substack Newsletter** (**https://laabestudio.substack.com/**).
 
@@ -31,7 +31,7 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ## Subscribe & Explore the Full Laabe Studio Ecosystem
 
-- **Read the Deep-Dive Engineering Columns (Seasons 31–72 & Beyond)**: https://laabestudio.substack.com/
+- **Read the Deep-Dive Engineering Columns (Seasons 31–73 & Beyond)**: https://laabestudio.substack.com/
 - **316 Free Offline Browser DevTools & Security Evaluators**: https://himanny607-boop.github.io/laabe-studio-site/tools/
 - **Official Storefront (`LS-130 $999` 500-Seat Sovereign Master Vault & 141 Live Stripe Checkouts)**: https://laabe-studio.pages.dev/
 - **Whop Flagship Store (80+ Pro Editions)**: https://whop.com/laabe-studio/
@@ -40,10 +40,11 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Single-File Security Auditors Index (Seasons 31–72 · 42 / 42 `--self-test` PASS)
+## Single-File Security Auditors Index (Seasons 31–73 · 43 / 43 `--self-test` PASS)
 
 | Season | Script | Auditor & Version | Core Security & Compliance Scope (SARIF 2.1.0 / JSON) | Self-Test Verification | Deep-Dive Column |
 |---|---|---|---|---|---|
+| **Season 73** | [`scripts/s73_agent_migration_audit73.py`](./scripts/s73_agent_migration_audit73.py) | `AgentMigrationAudit73 v8.3.0` | 2027 Multi-Agent Loop Breaker Policy Guardrails (`max_recursion_depth <= 12`, Hard Token Budget <= $250/run, Tool-Call Idempotency Required, Semantic Loop Hash Window >= 3, Circuit Breaker Cooldown >= 30s, Egress Allowlist Enforced & Max Child Agent Fanout <= 6 — 7 core rules + Pager Escalation Webhook) & Zero-Downtime Expand-Contract Schema Migrations (`lock_timeout_ms` 1–2000ms, `statement_timeout_ms` 1–15000ms, Phased Expand-Contract DDL, `CREATE INDEX CONCURRENTLY`, Backfill Batch <= 5000 Rows, Block Same-Release `DROP COLUMN` & Shadow-Read Checksum Parity — 7 core rules + Backfill IOPS Throttle) | **PASS** (6/6 scenarios · AGENT hardened 100/100 vs risk 7 findings / warn 85/100 · MIGRATION hardened 100/100 vs risk 7 findings / warn 85/100) | [Substack Issues #271–#274](https://laabestudio.substack.com/) |
 | **Season 72** | [`scripts/s72_edge_soc2_audit72.py`](./scripts/s72_edge_soc2_audit72.py) | `EdgeSoc2Audit72 v8.2.0` | 2027 Edge Workers WAF & Origin mTLS Hardening (Origin mTLS Enforced, Origin Firewall Locked to Edge Egress CIDRs, Bot Score Threshold >= 30, Edge Rate Limit <= 600 RPM, OWASP Core Managed Ruleset, Signed Edge-to-Origin HMAC Assertion Header & Worker CPU Budget <= 50ms — 7 rules) & Automated SOC 2 Type II Continuous Evidence Pipelines (S3 Object Lock / WORM Immutability, Cryptographic SHA-256 Hash-Chaining, >= 365-Day Audit Retention, <= 60-Min Collection Cadence SLO, Customer-Managed KMS Encryption, Control-Drift Alert Webhook & CC8.1 Dual-Review CI Provenance Proof — 7 rules) | **PASS** (6/6 scenarios · WAF hardened 100/100 vs risk 7 findings / warn 85/100 · SOC2 hardened 100/100 vs risk 7 findings / warn 85/100) | [Substack Issues #267–#270](https://laabestudio.substack.com/) |
 | **Season 71** | [`scripts/s71_billing_iam_audit71.py`](./scripts/s71_billing_iam_audit71.py) | `BillingIamAudit71 v8.1.0` | 2027 Stripe Webhook Idempotency & Ledger Safety (`Stripe-Signature` HMAC Verification, Replay Timestamp Tolerance <= 300s, `UNIQUE` `stripe_event_id` Ledger Constraint, Atomic Transactional Outbox, Outbound `Idempotency-Key`, Poison-Event Dead-Letter Queue & HTTP ACK <= 5000ms — 7 rules) & Multi-Cloud IAM Least-Privilege Guardrails (No `*`/`iam:*` Wildcard Actions, No Unrestricted `iam:PassRole` on `*`, Zero Long-Lived Static Access Keys / OIDC WIF, JIT Session TTL <= 3600s, Permission Boundary / Org SCP Attached, CI/CD OIDC Exact Repo/Branch `sub` Pinning & Immutable Org Audit Trail — 7 rules) | **PASS** (6/6 scenarios · Webhook hardened 100/100 vs risk 7 findings / warn 85/100 · IAM hardened 100/100 vs risk 7 findings / warn 85/100) | [Substack Issues #263–#266](https://laabestudio.substack.com/) |
 | **Season 70** | [`scripts/s70_mcp_finops_audit70.py`](./scripts/s70_mcp_finops_audit70.py) | `McpFinOpsAudit70 v8.0.0` | **70th Season Milestone** — 2027 MCP Server Hardening (SHA-256 Tool Manifest Pinning, AST Tool-Description Sanitization, OAuth Token TTL <= 900s, No Wildcard `*` Scopes, Egress DLP Secret Canary, Sandbox Network Allowlist & `max_tool_response_kb <= 128` — 7 rules) & AI Agent Token FinOps Watchdog (`max_tool_calls_per_turn <= 12`, Hard Daily Budget Circuit Breaker, `prompt_cache_hit_ratio >= 0.65`, Model Tier Routing, `max_context_tokens <= 64000`, Duplicate Tool-Call Dedup & Per-Tenant Cost Telemetry — 7 rules) | **PASS** (6/6 scenarios · MCP hardened 100/100 vs risk 7 findings / warn 85/100 · FinOps optimal 100/100 vs risk 7 findings / warn 85/100) | [Substack Issues #259–#262](https://laabestudio.substack.com/) |
@@ -91,16 +92,16 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ## Quick Start (Zero Dependencies · Zero Bytecode)
 
-Clone and verify all **42** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
+Clone and verify all **43** single-file security & FinOps auditors offline with **zero `pip install`** and **zero `.pyc` artifacts**:
 
 ```bash
 git clone https://github.com/himanny607-boop/laabe-studio-substack-cli-vault.git
 cd laabe-studio-substack-cli-vault
 
-# Verify a single auditor (e.g. Season 72 EdgeSoc2Audit72):
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s72_edge_soc2_audit72.py --self-test
+# Verify a single auditor (e.g. Season 73 AgentMigrationAudit73):
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s73_agent_migration_audit73.py --self-test
 
-# Verify all 42 Substack CLI Vault scripts in one command:
+# Verify all 43 Substack CLI Vault scripts in one command:
 for f in scripts/*.py; do
   echo "=== $f ==="
   PYTHONDONTWRITEBYTECODE=1 python3 -B "$f" --self-test
@@ -112,7 +113,7 @@ done
 Every security auditor emits native **OASIS SARIF 2.1.0** (and FinOps/Tax OS auditors emit deterministic JSON) for CI/CD automation. Inspect CLI flags for any `argparse`-enabled auditor via `--help`:
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s72_edge_soc2_audit72.py --help
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/s73_agent_migration_audit73.py --help
 ```
 
 ---
