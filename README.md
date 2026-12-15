@@ -1,5 +1,13 @@
 # Laabe Studio — Substack CLI Vault (Open-Source Single-File Security Auditors)
 
+<!-- LAABE_GH_CONVERSION_BANNER_V1 -->
+> **🎁 Limited-Time Launch Event (30% OFF) & 772 Free Browser Tools by Laabe Studio**
+> - 🛠️ **772 Zero-Login Local Calculators** (1099/S-Corp Tax, AI FinOps, SaaS Pricing, Cashflow): **[Try Free Online →](https://himanny607-boop.github.io/laabe-studio-site/tools/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🛍️ **30% OFF Editable Excel / Google Sheets & Printable Business Kits** (Instant Download on Etsy): **[Shop 30% OFF →](https://www.etsy.com/shop/LaabeStudio?coupon=NEWYEAR2027&utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🚀 **1,770+ Pro Toolkits & Commercial Bundles** (20% OFF with code `NEWYEAR2027`): **[Browse Whop Store →](https://whop.com/laabe-studio/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 📬 **Weekly Engineering & Solopreneur Briefings**: **[Subscribe on Substack →](https://laabestudio.substack.com/)**
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
 [![Scripts: 85](https://img.shields.io/badge/Auditors-85%20Single--File%20CLIs-00C853.svg)](#single-file-security-auditors-index-seasons-31115--57--57---self-test-pass--752-core-rules)
